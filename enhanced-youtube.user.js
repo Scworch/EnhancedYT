@@ -2,7 +2,7 @@
 // @name         Enhanced YouTube
 // @namespace    https://github.com/
 // @author       Scworch
-// @version      2.4.6
+// @version      2.4.7
 // @description  A customizable userscript that enhances the YouTube experience
 // @match        https://www.youtube.com/*
 // @match        https://youtube.com/*
