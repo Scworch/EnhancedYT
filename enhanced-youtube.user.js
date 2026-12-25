@@ -1,8 +1,9 @@
 // ==UserScript==
 // @name         Enhanced YouTube
 // @namespace    https://github.com/
+// @author       Scworch
 // @version      2.4.6
-// @description  YouTube playback and page component recovery enhancements
+// @description  A customizable userscript that enhances the YouTube experience
 // @match        https://www.youtube.com/*
 // @match        https://youtube.com/*
 // @match        https://m.youtube.com/*
